@@ -10,7 +10,7 @@ let package = Package(
   ],
   dependencies: [
     // Updates the installed app from the appcast each release publishes (ADR 0010, amendment).
-    .package(url: "https://github.com/sparkle-project/Sparkle", exact: "2.10.1")
+    .package(url: "https://github.com/sparkle-project/Sparkle", exact: "2.11.0")
   ],
   targets: [
     /// API models, the HTTP and event-stream client, and finding and starting the daemon. No UI.
